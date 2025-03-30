@@ -29,7 +29,7 @@ const NavBar = () => {
               <li><Link to="/contactanos" className={styles.navLink}>Contáctanos</Link></li>
             </ul>
 
-            <button className={styles.loginButton}>Iniciar Sesión</button>
+            <Link to="/login"><button className={styles.loginButton}>Iniciar Sesión</button> </Link>
         </nav>
       );
 }
